@@ -12,26 +12,31 @@ Atualmente, tenho direcionado meus estudos para **Desenvolvimento Front-end**, c
 
 ### 🚀 Tecnologias e ferramentas
 
-\<div align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,python,fastapi,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,python,fastapi,git,github,vscode)" /> \</div>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,python,fastapi,git,github,vscode" />
+</div>
 
 ---
 
 ### 💻 Projetos
 
-| Projeto                                                                        | Descrição                                                                     |
-| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------- |
-| [Arena360](https://github.com/fesouzaa10/Arena-360)                            | Plataforma de ingressos esportivos com experiência interativa em estádios 3D. |
-| [Buscador Facial](https://github.com/fesouzaa10/buscador-facial)               | Aplicação de reconhecimento e busca facial.                                   |
-| [FutebolMais](https://github.com/fesouzaa10/FutebolMais)                       | Projeto de desenvolvimento web com React.                                     |
-| [Organizador de Estudos](https://github.com/fesouzaa10/organizador-de-estudos) | Aplicação voltada à organização dos estudos.                                  |
-| [Projeto Devocional](https://github.com/fesouzaa10/projeto-devocional)         | Aplicação web de conteúdo devocional.                                         |
-| [Site MRF](https://github.com/fesouzaa10/SiteMrf)                              | Site institucional desenvolvido com Next.js.                                  |
+| Projeto | Descrição |
+|---|---|
+| [Arena360](https://github.com/fesouzaa10/Arena-360) | Plataforma de ingressos esportivos com experiência interativa em estádios 3D. |
+| [Buscador Facial](https://github.com/fesouzaa10/buscador-facial) | Aplicação de reconhecimento e busca facial. |
+| [FutebolMais](https://github.com/fesouzaa10/FutebolMais) | Projeto de desenvolvimento web com React. |
+| [Organizador de Estudos](https://github.com/fesouzaa10/organizador-de-estudos) | Aplicação voltada à organização dos estudos. |
+| [Projeto Devocional](https://github.com/fesouzaa10/projeto-devocional) | Aplicação web de conteúdo devocional. |
+| [Site MRF](https://github.com/fesouzaa10/SiteMrf) | Site institucional desenvolvido com Next.js. |
 
 ---
 
 ### 📊 Estatísticas do GitHub
 
-\<div align="center">   \<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=fesouzaa10&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=fesouzaa10\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&count_private=true)"/>   \<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=fesouzaa10&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=fesouzaa10\&layout=compact\&theme=tokyonight)"/> \</div>
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=fesouzaa10&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fesouzaa10&layout=compact&theme=tokyonight" />
+</div>
 
 ---
 
@@ -43,3 +48,11 @@ Evoluir constantemente como desenvolvedor, aprofundar meus conhecimentos em Fron
 
 ### 📫 Vamos nos conectar?
 
+<div align="center">
+  <a href="https://github.com/fesouzaa10" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/felipe-de-souza-cassemiro/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</div>
