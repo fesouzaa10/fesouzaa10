@@ -4,7 +4,7 @@
 
 Sou estudante de **Sistemas de Informação na Universidade Presbiteriana Mackenzie** e entusiasta da tecnologia.
 
-Gosto de transformar ideias em projetos reais, explorar novas ferramentas e desenvolver soluções que unam funcionalidade, criatividade e uma boa experiência para o usuário.
+Gosto de transformar problemas reais em projetos, explorar novas ferramentas e desenvolver soluções que unam funcionalidade, criatividade e uma boa experiência para o usuário.
 
 Atualmente, tenho direcionado meus estudos para **Desenvolvimento Front-end**, com interesse também em **Inteligência Artificial e Automação**.
 
